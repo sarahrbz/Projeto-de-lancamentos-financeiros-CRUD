@@ -9,7 +9,7 @@ namespace Projeto_de_lançamentos_financeiros_CRUD
 {
     internal class Banco
     {
-        private string stringConexao = "Data Source=localhost; Initial Catalog=bancoprojeto; User ID=usuario; Password=senha; TrustServerCertificate=True; Encrypt=True; Language=Portuguese";
+        private string stringConexao = "Data Source=localhost; Initial Catalog=bancoprojeto; User ID=usuarionovo; Password=senha; TrustServerCertificate=True; Encrypt=True; Language=Portuguese";
 
         private SqlConnection cn;
         private void conexao()

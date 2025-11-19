@@ -229,9 +229,16 @@ namespace Projeto_de_lançamentos_financeiros_CRUD
             bool retorno = lanc.editarLancamento();
 
             if (retorno)
+            {
                 MessageBox.Show("Lançamento atualizado com sucesso!");
+                AtualizarSaldo();
+            }
+             
             else
+            {
                 MessageBox.Show("Erro ao atualizar!");
+            }
+                
         }
 
         private void btnExcluir_Click(object sender, EventArgs e)
@@ -264,6 +271,9 @@ namespace Projeto_de_lançamentos_financeiros_CRUD
 
                 // Atualizar grid 
                 dataGridView1.DataSource = lanc.consultaLancamento("Todos");
+
+                //atualiza saldo
+                AtualizarSaldo();
 
                 // Limpa os campos 
                 txbID.Clear();
